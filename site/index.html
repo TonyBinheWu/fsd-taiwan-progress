@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FSD 台灣審查進度｜道路測試計畫審查中</title>
+    <meta name="description" content="依車輛安全審驗中心官方頁面，自動追蹤 Tesla FSD (Supervised) 在台審查進度。" />
+    <meta property="og:title" content="FSD 台灣審查進度" />
+    <meta property="og:description" content="目前進度：第 1 階段，道路測試計畫審查中。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:image" content="https://tonybinhewu.github.io/fsd-taiwan-progress/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+
+      <header class="site-header page-shell">
+        <a class="brand" href="#top" aria-label="FSD 台灣審查進度首頁">
+          <span class="brand-mark" aria-hidden="true">FS</span>
+          <span><b>FSD 台灣審查</b><small>公開進度追蹤</small></span>
+        </a>
+        <a class="source-link" href="https://www.vscc.org.tw/Home/Content/4562" target="_blank" rel="noreferrer">查看官方原文 ↗</a>
+      </header>
+
+      <section class="hero page-shell" id="top">
+        <div class="eyebrow"><span class="pulse"></span><span id="source-health">官方資料定期查核</span></div>
+        <div class="hero-grid">
+          <div>
+            <p class="kicker">TESLA FSD (SUPERVISED) · TAIWAN</p>
+            <h1 id="hero-title">道路測試計畫<br /><em>審查中</em></h1>
+            <p class="hero-summary" id="hero-summary">
+              目前位於四階段流程的第 <strong>1</strong> 階段。業者已提出道路測試計畫，車安中心正在審查；
+              <strong>尚未開始實際道路測試，也尚未核准提供車主使用。</strong>
+            </p>
+          </div>
+
+          <aside class="status-card" aria-label="目前審查狀態">
+            <div class="status-card-top"><span>目前進度</span><span class="live-chip" id="live-chip">LIVE</span></div>
+            <div class="step-number"><span id="step-number">01</span><small>/04</small></div>
+            <h2 id="current-step-title">提出道路測試計畫</h2>
+            <p id="current-step-detail">車安中心近期將邀集主管機關與專家學者召開技術審議會議，優先檢視道路測試計畫。</p>
+            <dl>
+              <div><dt>官方更新</dt><dd id="official-updated">2026-07-09 09:16:06</dd></div>
+              <div><dt>最近查核</dt><dd id="checked-at">載入中…</dd></div>
+            </dl>
+            <button class="refresh-button" type="button" id="refresh-button">重新載入進度 <span aria-hidden="true">↻</span></button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="progress-section page-shell" aria-labelledby="progress-title">
+        <div class="section-heading">
+          <div><p class="kicker">REVIEW ROADMAP</p><h2 id="progress-title">完整審查路徑</h2></div>
+          <p>依車輛安全審驗中心公開之四階段程序整理</p>
+        </div>
+
+        <ol class="timeline" id="timeline">
+          <li class="current" data-stage="1">
+            <div class="timeline-marker"><span>01</span></div>
+            <div class="timeline-content"><div class="timeline-title-row"><h3>提出道路測試計畫</h3><span class="stage-label current-label">目前進度</span></div><p>業者提交道路測試計畫，由車安中心進行審查。</p></div>
+          </li>
+          <li class="upcoming" data-stage="2">
+            <div class="timeline-marker"><span>02</span></div>
+            <div class="timeline-content"><div class="timeline-title-row"><h3>完成審查並報請核定</h3><span class="stage-label upcoming-label">尚未進入</span></div><p>審查完成並報請交通部核定後，才能依核定計畫展開測試。</p></div>
+          </li>
+          <li class="upcoming" data-stage="3">
+            <div class="timeline-marker"><span>03</span></div>
+            <div class="timeline-content"><div class="timeline-title-row"><h3>完成測試並提交報告</h3><span class="stage-label upcoming-label">尚未進入</span></div><p>業者完成道路測試，再提出安全驗證測試報告接受審查。</p></div>
+          </li>
+          <li class="upcoming" data-stage="4">
+            <div class="timeline-marker"><span>04</span></div>
+            <div class="timeline-content"><div class="timeline-title-row"><h3>最終核定與審驗</h3><span class="stage-label upcoming-label">尚未進入</span></div><p>報請交通部核定並完成型式安全審驗後，才可依核定內容提供使用。</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="meaning-section page-shell" aria-labelledby="meaning-title">
+        <div class="meaning-card">
+          <p class="kicker">STATUS EXPLAINED</p>
+          <h2 id="meaning-title">目前代表什麼？</h2>
+          <div class="meaning-grid">
+            <div><span class="meaning-icon yes" aria-hidden="true">✓</span><h3>已發生</h3><p id="meaning-done">台灣特斯拉已向車安中心提出道路測試計畫。</p></div>
+            <div><span class="meaning-icon now" aria-hidden="true">→</span><h3>正在進行</h3><p id="meaning-current">車安中心審查測試計畫，並準備技術審議會議。</p></div>
+            <div><span class="meaning-icon no" aria-hidden="true">×</span><h3>還沒發生</h3><p id="meaning-next">道路測試、報告審查、最終核定與提供車主使用。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="page-shell">
+        <p>非官方資訊頁面 · 進度判定僅依 VSCC 內文中「目前進度」標示</p>
+        <a href="https://www.vscc.org.tw/Home/Content/4562" target="_blank" rel="noreferrer">資料來源：財團法人車輛安全審驗中心</a>
+      </footer>
+    </main>
+  </body>
+</html>
